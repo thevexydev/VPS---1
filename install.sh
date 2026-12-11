@@ -57,7 +57,7 @@ show_menu() {
     echo -e "${WHITE}          [👹 ITZ VEXY PREMIUM VPS DASHBOARD 👹]          ${NC}"
     echo -e "${RED}==========================================================${NC}"
     echo -e "${WHITE}                ┌─────────────────────────┐               ${NC}"
-    echo -e "${WHITE}                │   ${RED}██╗   ██╗███████╗██╗   ██╗${WHITE}  │  <[SUKUNA V2] ${NC}"
+    echo -e "${WHITE}                │   ${RED}██╗   ██╗███████╗██╗   ██╗${WHITE}  │  <[Made By Itz Vexy] ${NC}"
     echo -e "${WHITE}                │   ${RED}██║   ██║██╔════╝╚██╗ ██╔╝${WHITE}  │               ${NC}"
     echo -e "${WHITE}                │   ${RED}╚██████╔╝█████╗   ╚████╔╝ ${WHITE}  │               ${NC}"
     echo -e "${WHITE}                └─────────────────────────┘               ${NC}"
